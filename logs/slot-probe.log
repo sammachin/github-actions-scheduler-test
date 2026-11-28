@@ -18483,3 +18483,4 @@ intended_utc=2026-11-28T15:10:00Z | run_started_at=2026-11-28T22:07:10Z | actual
 intended_utc=2026-11-28T15:15:00Z | run_started_at=2026-11-28T22:09:11Z | actual_run=2026-11-28T22:09:16Z | delay_sec=24851 | schedule=15 15 * * * | trigger=schedule | run_id=46195191201
 intended_utc=2026-11-28T15:20:00Z | run_started_at=2026-11-28T22:09:23Z | actual_run=2026-11-28T22:09:28Z | delay_sec=24563 | schedule=20 15 * * * | trigger=schedule | run_id=46195209164
 intended_utc=2026-11-28T15:25:00Z | run_started_at=2026-11-28T22:10:29Z | actual_run=2026-11-28T22:10:34Z | delay_sec=24329 | schedule=25 15 * * * | trigger=schedule | run_id=46195304911
+intended_utc=2026-11-28T15:30:00Z | run_started_at=2026-11-28T22:11:14Z | actual_run=2026-11-28T22:11:19Z | delay_sec=24074 | schedule=30 15 * * * | trigger=schedule | run_id=46195372804
