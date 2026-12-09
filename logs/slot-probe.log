@@ -21091,3 +21091,4 @@ intended_utc=2026-12-08T13:10:00Z | run_started_at=2026-12-09T00:01:42Z | actual
 intended_utc=2026-12-08T13:15:00Z | run_started_at=2026-12-09T00:04:14Z | actual_run=2026-12-09T00:04:19Z | delay_sec=38954 | schedule=15 13 * * * | trigger=schedule | run_id=48192600779
 intended_utc=2026-12-08T13:20:00Z | run_started_at=2026-12-09T00:10:36Z | actual_run=2026-12-09T00:10:46Z | delay_sec=39036 | schedule=20 13 * * * | trigger=schedule | run_id=48193610622
 intended_utc=2026-12-08T13:25:00Z | run_started_at=2026-12-09T00:10:53Z | actual_run=2026-12-09T00:10:59Z | delay_sec=38753 | schedule=25 13 * * * | trigger=schedule | run_id=48193653665
+intended_utc=2026-12-08T13:30:00Z | run_started_at=2026-12-09T00:12:29Z | actual_run=2026-12-09T00:12:40Z | delay_sec=38549 | schedule=30 13 * * * | trigger=schedule | run_id=48193902473
