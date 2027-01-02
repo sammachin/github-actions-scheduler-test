@@ -28164,3 +28164,4 @@ intended_utc=2027-01-02T02:40:00Z | run_started_at=2027-01-02T09:34:04Z | actual
 intended_utc=2027-01-02T02:45:00Z | run_started_at=2027-01-02T09:36:41Z | actual_run=2027-01-02T09:37:03Z | delay_sec=24701 | schedule=45 2 * * * | trigger=schedule | run_id=53279336060
 intended_utc=2027-01-02T02:55:00Z | run_started_at=2027-01-02T09:39:03Z | actual_run=2027-01-02T09:39:09Z | delay_sec=24243 | schedule=55 2 * * * | trigger=schedule | run_id=53279574220
 intended_utc=2027-01-02T02:50:00Z | run_started_at=2027-01-02T09:39:49Z | actual_run=2027-01-02T09:39:54Z | delay_sec=24589 | schedule=50 2 * * * | trigger=schedule | run_id=53279648253
+intended_utc=2027-01-02T03:00:00Z | run_started_at=2027-01-02T09:41:20Z | actual_run=2027-01-02T09:41:26Z | delay_sec=24080 | schedule=0 3 * * * | trigger=schedule | run_id=53279809432
